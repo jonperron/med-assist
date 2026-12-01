@@ -30,7 +30,7 @@
     "eslint": "^9.39.4",
     "eslint-config-next": "^16.4.0",
     "jsdom": "^29.0.1",
-    "minimatch": ">=11.0.1",
+    "minimatch": ">=11.0.10",
     "openapi-typescript": "^7.13.0",
     "tailwindcss": "^4",
     "typescript": "^5",
